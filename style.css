@@ -1,10 +1,32 @@
 nav, footer {
     background-color: #CEBF9F;
+    width: 1440px;
+    height: 79px;
+    align-self: stretch;
+}
+
+.contents-box {
+    background-color: #0F1F11;
+    border-radius: 0 0 66px 66px;
+    width: 1440px;
+    height: 308px;
+}
+
+.contents {
+    width: 861px;
+    height: 64px;
+    color: #C5842A;
+    text-align: center;
+    font-family: "Cormorant SC";
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+
 }
 
 body {
     background-color: #AB9971;
-
 }
 
 h1 {
