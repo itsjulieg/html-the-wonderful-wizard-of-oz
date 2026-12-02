@@ -1,14 +1,15 @@
 nav, footer {
     background-color: #CEBF9F;
-    width: 1440px;
+    width: 100%;
     height: 79px;
+    padding: 0px 0px 0px 0px;
     align-self: stretch;
 }
 
 .contents-box {
     background-color: #0F1F11;
     border-radius: 0 0 66px 66px;
-    width: 1440px;
+    width: 100%;
     height: 308px;
 }
 
@@ -27,6 +28,8 @@ nav, footer {
 
 body {
     background-color: #AB9971;
+    align-items: center;
+    scroll-behavior: smooth;
 }
 
 h1 {
@@ -62,11 +65,14 @@ p {
     width: 792px;
     flex-shrink: 0;
     color: #0F1F11;
+    text-align: left;
     font-family: "Cormorant Garamond";
     font-size: 16px;
     font-style: normal;
     font-weight: 600;
     line-height: normal;
+    width: 100%;
+    max-width: 792px;
 }
 
 .background-image {
