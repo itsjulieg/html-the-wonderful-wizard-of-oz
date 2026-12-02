@@ -7,16 +7,41 @@
         <link rel="stylesheet" href="wireframe.css">
     </head>
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="sourcecredits.html">Source Credits</a></li>
-            </ul>
-    </header>
-
     <body>
+        <header>
+            <nav aria-label="Main navigation">
+                <!-- Top row container for logo and hamburger -->
+
+                <!-- Logo on the left -->
+                <a href="index.html" class="nav-logo" aria-label="Home">
+                    <div class="nav-logo-circle">LOGO</div>
+                </a>
+
+                <div class="flex-right">
+                <!-- Hamburger menu button - only visible on mobile -->
+                    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+                        <span class="sr-only">Toggle navigation menu</span>
+                    </button>
+
+
+                <!-- your HTML pages go in this list-->
+                    <ul id="main-nav" aria-expanded="false">
+                        <li>
+                            <a href="">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                            Source Credits
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </nav>
+        </header>
+    
         <h1>The Wonderful Wizard of Oz </h1>
 
         <h2>Contents</h2>
@@ -28,5 +53,11 @@
         <p>Chicago, April, 1900.</p>
 
         <h2>The Cyclone</h2>
+
+        <footer>
+            <p>2026</p>
+        </footer>
+
+        <script src="nav.js"></script>
     </body>
 </html>
