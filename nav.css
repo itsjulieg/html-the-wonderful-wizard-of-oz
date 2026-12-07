@@ -1,0 +1,12 @@
+.site-header {
+    display: flex;
+    align-self: stretch;
+    padding: 1rem 2rem;
+    background: #CEBF9F;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+nav {
+
+}
