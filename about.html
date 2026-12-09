@@ -12,43 +12,31 @@
 
 <body>
     <header class="site-header">
-        <nav aria-label="Main navigation">
-            <!-- Top row container for logo and hamburger -->
-
-            <!-- Logo on the left -->
-            <a href="index.html" class="nav-logo" aria-label="Home">
-                <div class="nav-logo-circle">LOGO</div>
+        <div class="logo">
+            <a href="index.html" aria-label="Home">
+                <img src="images/Logo.png" alt="Trendy Talkz Logo" />
             </a>
-
-            <div class="flex-right">
-                <!-- Hamburger menu button - only visible on mobile -->
-                <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
-                    <span class="sr-only">Toggle navigation menu</span>
-                </button>
-
-
-                <!-- your HTML pages go in this list-->
-                <ul id="main-nav" aria-expanded="false">
-                    <li>
-                        <a href="about.html">
-                            About
-                        </a>
-                    </li>
-                    <li>
-                        <a href="sourcecredits.html">
-                            Source Credits
-                        </a>
-                    </li>
-
+        </div>
+        <div>
+            <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation menu">
+                <span class="icon" aria-hidden="true">☰</span>
+            </button>
+            <nav class="nav" id="main-nav">
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="sourcecredits.html">Source Credits</a></li>
                 </ul>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <h1>About</h1>
 
-        <p>This is the About page for The Wonderful Wizard of Oz.</p>
+    <main>
+        <div class="main-text">
+            <h2>About</h2>
+
+            <p>This is the About page for The Wonderful Wizard of Oz.</p>
+        </div>
     </main>
 
     <footer>
