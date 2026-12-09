@@ -149,6 +149,8 @@ p {
 .full-story-text {
     width: min(580px, calc(100% - 2rem));
     margin-inline: auto;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
 }
 
 footer {
