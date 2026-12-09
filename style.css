@@ -53,17 +53,24 @@
 }
 
 .contents {
-    width: 861px;
-    height: 64px;
     color: #C5842A;
     text-align: center;
-    place-content: center;
     font-family: "Cormorant SC";
     font-size: 64px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    /* keep the rest of your styles */
+}
 
+.arrow {
+    width: 75px;
+    height: 75px;
+    
 }
 
 body {
@@ -103,7 +110,7 @@ h1,h2 {
 }
 
 p {
-    width: 792px;
+    max-width: 580px;
     flex-shrink: 0;
     color: #0F1F11;
     text-align: left;
@@ -112,12 +119,13 @@ p {
     font-style: normal;
     font-weight: 600;
     line-height: normal;
+    line-height: 1.5;
+    padding: 5px;
     width: 100%;
-    max-width: 792px;
 }
 
 .full-story-text {
-    width: min(792px, calc(100% - 2rem));
+    width: min(580px, calc(100% - 2rem));
     margin-inline: auto;
 }
 
