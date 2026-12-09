@@ -76,6 +76,16 @@
 
 }
 
+a {
+    color: #0F1F11;
+    transition: 0.2s color ease;
+}
+
+a:hover {
+    color: #82029f;
+    outline: none;
+}
+
 body {
     background-color: #AB9971;
     place-content: center;
