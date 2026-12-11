@@ -168,6 +168,12 @@ br {
     padding-bottom: 4rem;
 }
 
+.all-cap-text p {
+    text-align: center;
+    place-content: center;
+    justify-content: center;
+}
+
 footer {
     background-color: #CEBF9F;
     width: 100%;
