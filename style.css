@@ -70,14 +70,30 @@
     /* keep the rest of your styles */
 }
 
+.contents-page p {
+    color:#C5842A;
+    width: 100%;
+    height: 100%;
+    display: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .arrow {
     width: 75px;
     height: 75px;
     transition: transform 0.3s ease;
 }   
 
-.arrow:hover{
+.arrow:hover, .upside-down-arrow:hover{
     transform: scale(1.35);
+}
+
+.upside-down-arrow {
+    width: 75px;
+    height: 75px;
+    transition: transform 0.3s ease;
+    rotate: 180deg;
 }
 
 a {
@@ -98,6 +114,10 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
+body.contents-body {
+    background-color: #0F1F11;
 }
 
 main {
