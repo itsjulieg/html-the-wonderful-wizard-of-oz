@@ -21,7 +21,7 @@
 }
 
 .title-box {
-    background: radial-gradient(50% 50% at 50% 50%, #204B25 0%, #1C341F 89.42%);
+    background: radial-gradient(50% 50% at 50% 50%, #204B25 0%, #1C341F 89.42%), transparent;
     width: 100%;
     height: 790px;
     display: flex;
@@ -132,7 +132,7 @@ a:hover {
 }
 
 body {
-    background-color: #CEBF9F;
+    background-color: #AB9971;
     place-content: center;
     scroll-behavior: smooth;
     margin: 0;
@@ -211,7 +211,9 @@ br {
 }
 
 .main-text {
-    background-color: #AB9971;
+    position: relative;
+    isolation: isolate;
+    background-color: #AB9971, transparent;
     width: min(580px, calc(100% - 2rem));
     margin-inline: auto;
     padding-top: 4rem;
