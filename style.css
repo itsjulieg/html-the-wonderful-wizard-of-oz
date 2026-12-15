@@ -15,7 +15,7 @@
     display: flex;
     align-self: stretch;
     padding: 1rem 2rem;
-    background: #CEBF9F;
+    background: #ffe8c0;
     width: 100%;
     box-sizing: border-box;
 }
@@ -132,7 +132,7 @@ a:hover {
 }
 
 body {
-    background-color: #AB9971;
+    background-color: #e6c89a;
     place-content: center;
     scroll-behavior: smooth;
     margin: 0;
@@ -194,7 +194,7 @@ h3 {
 main p {
     max-width: 580px;
     flex-shrink: 0;
-    color: #0F1F11;
+    color: #0b160c;
     text-align: left;
     font-family: "Cormorant Garamond", "Times New Roman", serif;
     font-size: 16px;
@@ -213,7 +213,7 @@ br {
 .main-text {
     position: relative;
     isolation: isolate;
-    background-color: #AB9971, transparent;
+    background-color: #e6c89a;
     width: min(580px, calc(100% - 2rem));
     margin-inline: auto;
     padding-top: 4rem;
@@ -227,7 +227,7 @@ br {
 }
 
 footer {
-    background-color: #CEBF9F;
+    background-color: #f4e5cc;
     font-family: "Cormorant Garamond", "Times New Roman", serif;
     width: 100%;
     height: 79px;
