@@ -136,7 +136,7 @@ a:hover {
 }
 
 body {
-    background-color: #e6c89a;
+    background-color: rgb(159, 159, 159);
     place-content: center;
     scroll-behavior: smooth;
     margin: 0;
@@ -151,10 +151,13 @@ body.contents-body {
 
 main {
     flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 .start-color {
     background-color: rgb(159, 159, 159);
+    padding-bottom: 0;
 }
 
 .start-color h2,
@@ -162,8 +165,10 @@ main {
     color: #343333;
 }
 
-.end-color body {
+.end-color {
     background-color: #e6c89a;
+    padding-top: 40px;
+    padding-bottom: 40px;
 }
 
 .end-color h2,
@@ -228,6 +233,12 @@ main p {
     width: 100%;
 }
 
+main::after {
+    content: "";
+    flex: 1;
+    background-color: #e6c89a;
+}
+
 br {
     margin: 1rem
 }
@@ -238,15 +249,16 @@ br {
     text-wrap: pretty;
     width: 100%;
     padding-top: 4rem;
-    padding-bottom: 4rem;
+    padding-bottom: 0;
 }
 
 .main-text > div {
-    padding-inline: max(1rem, calc((100% - 590px) / 2));
+    padding-inline: 0;
 }
 
 .main-text p {
     text-indent: 40px;
+    margin-inline: auto;
 }
 
 .all-cap-text p {
