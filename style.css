@@ -105,6 +105,10 @@
     transform: scale(1.35);
 }
 
+.contents-page h3 a:hover {
+    color: aliceblue;
+}
+
 .upside-down-arrow {
     width: 75px;
     height: 75px;
@@ -149,12 +153,30 @@ main {
     flex: 1;
 }
 
+.start-color {
+    background-color: rgb(159, 159, 159);
+}
+
+.start-color h2,
+.start-color p {
+    color: #343333;
+}
+
+.end-color body {
+    background-color: #e6c89a;
+}
+
+.end-color h2,
+.end-color p {
+    color: #0c3612;
+}
+
 h1 {
     color: #0F1F11;
     text-align: center;
     place-content: center;
     font-family: "Cormorant SC", "Times New Roman", serif;
-    font-size: 64px;
+    font-size: 68px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -165,7 +187,7 @@ h2 {
     text-align: center;
     place-content: center;
     font-family: "Cormorant SC", "Times New Roman", serif;
-    font-size: 42px;
+    font-size: 46px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -175,7 +197,7 @@ h3 {
     color: #0F1F11;
     text-align: left;
     font-family: "Cormorant SC", "Times New Roman", serif;
-    font-size: 30px;
+    font-size: 34px;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -197,7 +219,7 @@ main p {
     color: #0b160c;
     text-align: left;
     font-family: "Cormorant Garamond", "Times New Roman", serif;
-    font-size: 16px;
+    font-size: 19px;
     font-style: normal;
     font-weight: 600;
     line-height: normal;
@@ -207,17 +229,24 @@ main p {
 }
 
 br {
-    margin: 4rem;
+    margin: 1rem
 }
 
 .main-text {
     position: relative;
     isolation: isolate;
-    background-color: #e6c89a;
-    width: min(580px, calc(100% - 2rem));
-    margin-inline: auto;
+    text-wrap: pretty;
+    width: 100%;
     padding-top: 4rem;
     padding-bottom: 4rem;
+}
+
+.main-text > div {
+    padding-inline: max(1rem, calc((100% - 590px) / 2));
+}
+
+.main-text p {
+    text-indent: 40px;
 }
 
 .all-cap-text p {
@@ -243,7 +272,7 @@ footer {
         flex: 1 1 100%; /* Full width on mobile */
         
         max-width: 100%; /* Prevent overflow */
-        padding: 2rem;
+        padding-block: 2rem;
         word-wrap: break-word;
         overflow-wrap: break-word;
     }
