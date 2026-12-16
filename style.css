@@ -293,12 +293,38 @@ footer {
 /* media queries */
 /* Mobile fixes for text overflow */
 @media (max-width: 768px) {
+
+    html,
+    body {
+        background-color:rgb(159, 159, 159);
+    }
+
+    body {
+        min-height: 100%;
+        min-height: 100%;
+    }
+
     .main-text {
         flex: 1 1 100%; /* Full width on mobile */
-        
         max-width: 100%; /* Prevent overflow */
-        padding-block: 2rem;
         word-wrap: break-word;
         overflow-wrap: break-word;
+        width: auto;
+    }
+
+    .sources-content h3,
+    .sources-content p {
+        width: auto;
+        padding-left: 0;
+    }
+
+    .sources-content p {
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        margin-top: auto;
+        box-sizing: border-box;
+        width: 100%;
     }
 }
