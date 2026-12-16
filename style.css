@@ -172,6 +172,7 @@ main {
 }
 
 .end-color h2,
+.end-color h3,
 .end-color p {
     color: #0c3612;
 }
@@ -267,8 +268,20 @@ br {
     justify-content: center;
 }
 
+.sources-content h3,
+.sources-content p {
+    padding-left: 400px;
+    width: 100%;
+}
+
+.sources-content p {
+    max-width: 1050px; 
+    line-height: normal;
+    line-height: 1.5;
+}
+
 footer {
-    background-color: #f4e5cc;
+    background-color:#ffe8c0;
     font-family: "Cormorant Garamond", "Times New Roman", serif;
     width: 100%;
     height: 79px;
